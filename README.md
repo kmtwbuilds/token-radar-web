@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Token Radar 📡
 
-## Getting Started
+🔗 **Live demo:** https://token-radar-web.vercel.app
 
-First, run the development server:
+Dashboard token live untuk memantau token yang sedang trending, melihat grafik interaktif, dan mengelola watchlist pribadi — dalam satu tampilan yang cepat dan responsif.
+
+A live token dashboard for tracking trending tokens, exploring interactive charts, and managing a personal watchlist — all in one fast, responsive view.
+
+## ✨ Fitur | Features
+
+- **Trending tokens** — daftar token yang sedang naik daun / tokens gaining momentum right now
+- **Interactive charts** — grafik harga interaktif untuk analisis cepat / interactive price charts for quick analysis
+- **Watchlist** — simpan dan pantau token favoritmu / save and track your favorite tokens
+- **Responsive UI** — nyaman di desktop maupun mobile / works well on desktop and mobile
+
+## 🛠️ Tech Stack
+
+- [Next.js](https://nextjs.org) (App Router)
+- [React](https://react.dev)
+- [TypeScript](https://www.typescriptlang.org)
+- CSS
+- Deployed on [Vercel](https://vercel.com)
+
+## ▶️ Menjalankan Secara Lokal | Run Locally
 
 ```bash
+git clone https://github.com/Babi-1987/token-radar-web.git
+cd token-radar-web
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka [http://localhost:3000](http://localhost:3000) di browser untuk melihat hasilnya. / Open [http://localhost:3000](http://localhost:3000) in your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Untuk build produksi / For a production build:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## 👤 Author
 
-To learn more about Next.js, take a look at the following resources:
+**Yusuf Dwi** — Web Developer & AI Video Creator, Kediri, Indonesia
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- GitHub: [@Babi-1987](https://github.com/Babi-1987)
+- Email: yusufkabol79@gmail.com
